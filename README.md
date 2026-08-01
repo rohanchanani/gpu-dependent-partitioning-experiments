@@ -78,6 +78,12 @@ NERSC Perlmutter GPU nodes: AMD EPYC 7763 CPU, four NVIDIA A100 40 GB GPUs per
 node, NVIDIA HPC SDK 25.5 CUDA 12.9. The exact source revisions and CMake caches
 are under `provenance/` and in A1/A2.
 
+One timestamped, substantial incremental rebuild of the Realm benchmark took
+4 minutes 34 seconds with `-j 8` on a Perlmutter GPU node. This is not a clean
+source-build measurement; the command, timestamps, compiled units, and limits
+of the evidence are recorded in
+`provenance/perlmutter_build_duration_evidence.md`.
+
 ## License
 
 Apache License 2.0. Final CSV data, artifact scripts, and documentation in this
